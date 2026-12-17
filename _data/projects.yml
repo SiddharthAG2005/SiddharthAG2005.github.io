@@ -1,0 +1,46 @@
+# Add / edit projects here — no HTML needed.
+# Fields: name (required), description, year, tags (list), url, source
+
+- name: RISC-V SoC Tapeout (1-TOPS)
+  description: >-
+    Taking an RV32IMC SoC from SystemVerilog RTL to silicon on TSMC 28 nm as
+    part of the 2027 VLSI Society of India Tapeout Cohort. Implemented the
+    core and AXI4 interconnect, integrated SPI/UART/DMA/JTAG peripherals, and
+    verified against Spike in lockstep with cocotb, Xcelium, Genus, and
+    Conformal LEC; emulated on PYNQ-Z2 running FreeRTOS.
+  year: 2026
+  tags: [systemverilog, risc-v, soc, cocotb, fpga]
+  url: ""
+  source: ""
+
+- name: FPGA Ethernet Networking System
+  description: >-
+    Modular Ethernet RTL datapath for frame TX/RX, CRC validation, filtering,
+    and buffering with ready/valid backpressure. Validated with self-checking
+    C++ and cocotb tests, a PYNQ-Z2 AXI-Lite overlay, and a custom Linux
+    driver in an isolated guest.
+  year: 2026
+  tags: [verilog, ethernet, fpga, linux, cocotb]
+  url: ""
+  source: ""
+
+- name: CAD for VLSI — IEEE-754 FP Adder & RTL Synthesis
+  description: >-
+    Parameterized Bluespec SystemVerilog RTL modules including an IEEE-754
+    floating-point adder, arbiters, and datapath pipelines. Synthesized
+    alternative microarchitectures to analyze critical paths, area, and Fmax
+    (reaching ~666.67 MHz under course synthesis constraints).
+  year: 2026
+  tags: [bluespec, rtl, synthesis, vlsi]
+  url: ""
+  source: ""
+
+- name: Semantic Smoothing for Language Models
+  description: >-
+    Undergraduate research at IIT Madras investigating semantic smoothing for
+    n-gram language models and benchmarking against Kneser-Ney and neural
+    language-model baselines on WikiText.
+  year: 2025
+  tags: [python, nlp, machine-learning, research]
+  url: ""
+  source: ""

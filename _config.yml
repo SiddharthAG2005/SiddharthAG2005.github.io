@@ -1,0 +1,45 @@
+# --- Site basics -------------------------------------------------------------
+title: Siddharth A G
+tagline: Electrical Engineering (Dual Degree) @ IIT Madras
+description: >-
+  Personal site — hardware, RISC-V, SoC design, and machine learning.
+
+url: "https://siddharthag2005.github.io"
+baseurl: ""
+
+author:
+  name: Siddharth A G
+  # Fill these in if you want them public; leave blank to hide.
+  email: ""
+  github: SiddharthAG2005
+  linkedin: ""
+  scholar: ""
+
+# Link your CV at assets/cv.pdf
+cv_url: "/assets/cv.pdf"
+
+# --- Build ------------------------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+permalink: /blog/:year/:slug/
+timezone: Asia/Kolkata
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+# Files Jekyll should not copy into the built site
+exclude:
+  - README.md
+  - serve.sh
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .gitignore

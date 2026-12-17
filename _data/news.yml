@@ -1,0 +1,11 @@
+# News items shown on the About page.
+# Fields: date, content (supports Markdown links)
+
+- date: "Dec 2026"
+  content: "Launched this personal site."
+
+- date: "May 2026"
+  content: "Joined Texas Instruments (Bengaluru) as an Embedded Software Intern working on Zephyr RTOS SoC drivers."
+
+- date: "Jan 2026"
+  content: "Selected for the 2027 VLSI Society of India 1-TOPS Tapeout Cohort (RV32IMC SoC on TSMC 28 nm)."
