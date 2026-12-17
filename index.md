@@ -1,9 +1,17 @@
 ---
 layout: default
 title: null
+wide: true
 ---
 
-<div class="post">
+<div class="about-layout">
+  <aside class="side-art">
+    <figure>
+      <img src="{{ '/assets/img/left-side.jpg' | relative_url }}" alt="We Bare Bears peeking down" loading="eager">
+    </figure>
+  </aside>
+
+  <div class="post">
   <header class="post-header">
     <h1 class="post-title"><strong>{{ site.title }}</strong></h1>
     <p class="desc">
@@ -73,4 +81,5 @@ title: null
       </table>
     </div>
   </article>
+  </div>
 </div>

@@ -47,6 +47,10 @@ body.fixed-top-nav {
   padding-inline: 1.25rem;
 }
 
+body.page-wide {
+  --container-w: 1180px;
+}
+
 /* --- Fixed Top Navbar -------------------------------------------- */
 
 .navbar.fixed-top {
@@ -270,6 +274,46 @@ img { max-width: 100%; height: auto; border-radius: 8px; }
   color: var(--text-dim);
   font-size: 0.98rem;
   margin: 0;
+}
+
+/* --- About Layout & Left Side Art -------------------------------- */
+
+.about-layout {
+  display: block;
+}
+
+.side-art {
+  max-width: 240px;
+  margin: 0 auto 1.75rem;
+}
+
+.side-art figure {
+  margin: 0;
+}
+
+.side-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+@media (min-width: 860px) {
+  .about-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .side-art {
+    max-width: none;
+    margin: 0;
+    position: sticky;
+    top: calc(var(--nav-h) + 2.5rem);
+  }
 }
 
 /* --- About Profile Image (Right Side) ---------------------------- */
